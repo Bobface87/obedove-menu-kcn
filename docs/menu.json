@@ -1,7 +1,7 @@
 [
   {
     "restaurant": "Hoffer",
-    "soup": "0,33 l Domáci slepačí vývar s mäsom, koreňovou zeleninou a niťovkami",
+    "soup": "0,33 l Kelová polievka s párkom a zemiakmi",
     "meals": [
       {
         "menu": 1,
@@ -26,7 +26,7 @@
       {
         "menu": 5,
         "name": "Jedlá môžu obsahovať zložky spôsobujúce alergickú reakciu podľa výnosu MP SR č. 1187/2004",
-        "price": "9,40 €"
+        "price": "8,90 €"
       }
     ],
     "dessert": null
@@ -34,55 +34,39 @@
   {
     "restaurant": "Quo Vadis",
     "type": "ocr_menu",
-    "image_url": "https://www.quovadisnitra.sk/wp-content/uploads/2026/12/pondelok-6-724x1024.jpg",
-    "starter": "100g Studený skagen šalát, krevety so smotanou créme fraiche, kôprom:a citrónom, podávaný s toastom. /1,2,3,7,10/ 9,90 €",
-    "soup": "0,25 l Krém z červenej papriky s mascarpone. /7/",
+    "image_url": "https://www.quovadisnitra.sk/wp-content/uploads/2026/12/pondelok-7-724x1024.jpg",
+    "starter": "100g Studený skagen šalát, krevety so smotanou créme fraiche, kôprom a citrónom, podávaný s toastom. /1,2,3,710/9,90€",
+    "soup": "0,25 | Hovädzí vývar s pečeňovými knedličkami. /1,3,9/",
     "meals": [
       {
-        "name": "CLASSIC MENU - REZEŇ",
-        "description": "350g / 150g Vyprážaný bravčový rezeň s majonézovým šalátom. /1,3,7,10/",
+        "name": "CLASSIC MENU - ŠVÉDSKE MÄSOVÉ GUĽKY",
+        "description": "400g / 200g Švédske mäsové guľky v smotanovej omáčke, podávané so zemiakovou kašou, hráškom a brusnicami. /1,3,7/",
         "price": "10,90 €"
       },
       {
-        "name": "DAILY CHOICE MENU - RIGATONI CARBONARA",
-        "description": "400g Domáce vaječné rigatoni so žitkovým krémom, parmezánom, slaninou a čiernym korením. /1,3,7/",
+        "name": "DAILY CHOICE MENU - SYROVÉ KROKETY",
+        "description": "350g/150g Vyprážané syrové krokety v panko strúhanke s jalapeňos, podávané s batatovými hranolkami a coleslaw šalátom. /1,3,7/",
         "price": "12,90 €"
       },
       {
         "name": "FIT MENU - KREVETY RED CURRY",
-        "description": "400g/150g Ryžové rezance s red curry omáčkou, grilované krevety, kokosové mlieko, bambusové výhonky, mrkva, brokolica, sójové kličky a čierny sezam. /2,4,6,11/",
+        "description": "400g/150g Ryžové rezance s red curry omáčkou, grilované krevety, kokosové mlieko, bambusové výhonky, mrkva, brokolica, sójové kličky a čierny sezam. /[2,4.,6,11/",
         "price": "15,90 €"
       },
       {
         "name": "BUSINESS MENU - JELEŇ",
-        "description": "400g /200g Sous-vide stehno z jeleňa, restované bylinkové špecle, hubová omáčka a paštrnákové čipsy. /1,3,7/",
+        "description": "400g /200g Sous-vide stehno z jeleňa, restované bylinkové špecle, hubová omáčka a paštrnákové čipsy. /[1,3,7/",
         "price": "18,90 €"
       }
     ]
   },
   {
     "restaurant": "Bellissimo",
-    "type": "ocr_menu",
+    "type": "image_menu",
     "image_url": "https://bellissimonitra.com/wp-content/uploads/2026/12/menu-bellissimo-8-722x1024.jpg",
     "starter": "",
-    "soup": "2. 3504/30g Ouesadilla strhaným bravčovým, čerstvou zeleninou, cheddarom, avokádovým dipom a hranolkami [1,3,7] 9,90€",
-    "meals": [
-      {
-        "name": "MENU 3",
-        "description": "350g/150g Grilovaný filet Lososa na bylinkách, šafranové risotto, petržlenová vňať a pažítkový olej (4,7]",
-        "price": "10,90 €"
-      },
-      {
-        "name": "MENU 4",
-        "description": "550g Pizza podľa týždennej ponuky (1/7) 820€",
-        "price": null
-      },
-      {
-        "name": "MENU 5",
-        "description": "350g/50g Jelenie ragú s karlovarskou knedľou, viedenskou cibuľkou a brusnicami (1,3,7) NAN INYŇYN Piatok % x M NÁ Francúzka polievka s mušličkami 300m! (1.5.2) | | | “1 ĎaBog/509 Poké bowle s morčacím panko rezňom, terivaki omáčkou, edamame, wakame, uhorkou, A N mrkvou, reďkovkou, cibuľkou, wasabi majonézou a sezamom (3,6,7 8) | | |. 2350g Palacinky s banánom, nutelou, čokoládou a domácou šlahačkou [8) 920€ | | 3/350g/1 Grilovaný filet Lososa na bylinkách, šafranové risotto, petržlenová vňať a pažítkový olej (4,7) U 4. 550g Pizza podľa týždennej ponuky (17) “) | 5. 350g/150g Jelenie ragú s karlovarskou knedľou, viedenskou cibuľkou a brusnicarni (1,3,7) A A | Slepačia polievka s domácimi rezancami, zeleninou a mäsom (1,3,9) +2€ | A Zmena prílohy + 1€",
-        "price": "14,90 €"
-      }
-    ]
+    "soup": "",
+    "meals": []
   },
   {
     "restaurant": "Buganka",
@@ -93,17 +77,17 @@
   },
   {
     "restaurant": "Hospúdka u Slováka",
-    "soup": "Česká bramboračka s lesnými hubami 0,3 l (1)",
+    "soup": "Hovädzí vývar s pečeňovými haluškami 0,3 l (1,3,9)",
     "meals": [
       {
         "menu": 1,
-        "name": "Segedínsky guláš, parená knedľa 150 g (1,7)",
-        "price": "10,90 €"
+        "name": "Vyprážaný viedenský teľací rezeň, viedenský zemiakový šalát s cibuľou 200 g (1,3,7)",
+        "price": "12,90 €"
       },
       {
         "menu": 2,
-        "name": "Vyprážaný bravčový karbonátok, fazuľový prívarok, chlieb 200 g (1,3,7)",
-        "price": "9,90 €"
+        "name": "Na panvičke pečený losos, syrová omáčka s čerstvým špenátom, varené baby zemiaky s maslom 300 g (1,3,4)",
+        "price": "12,90 €"
       },
       {
         "menu": 4,
@@ -134,22 +118,33 @@
   },
   {
     "restaurant": "Kotolňa",
-    "type": "error",
-    "status": "error",
-    "message": "Menu sa nepodarilo načítať",
-    "image_url": "",
-    "soup": {
-      "price": "",
-      "items": []
-    },
-    "meals": {
-      "price": "",
-      "items": []
-    },
-    "dessert": {
-      "price": "",
-      "items": []
-    }
+    "soup": "0,40 l Slepačí vývar s mäsom, zeleninou a rezancami",
+    "meals": [
+      {
+        "name": "Bravčová panenka na krémovom hokkaido rizote s parmezánom",
+        "price": "8,90 €"
+      },
+      {
+        "name": "Zemiakové lokše s trhaným kačacím stehnom a karamelizovanou červenou kapustou (HU)",
+        "price": "9,50 €"
+      },
+      {
+        "name": "Pizza Talianska (paradajková omáčkam, mozzarella, prošuto, rukola, parmezán)",
+        "price": "8,90 €"
+      },
+      {
+        "name": "Miešané šalátové listy, grilovaný kozí syr, marhuľové čatní, sušené paradajky, pizza chlieb",
+        "price": "8,90 €"
+      },
+      {
+        "name": "Kuracia quesadilla (kuracie prsia, bbq omáčka, čedar, kukurica) s hranolkami",
+        "price": "8,90 €"
+      },
+      {
+        "name": "Vyprážané rybie filé, zemiakové pyré, tatárska omáčka",
+        "price": "8,70 €"
+      }
+    ]
   },
   {
     "restaurant": "Sakura",
@@ -182,20 +177,20 @@
     "restaurant": "U Krba",
     "type": "classic_menu",
     "soup": {
-      "name": "Slepačí vývar s pečeňovými haluškami, zeleninou a mäsom",
-      "allergens": "1,3,7,9"
+      "name": "Hrachová so zeleninou",
+      "allergens": "7"
     },
     "meals": [
       {
         "menu": "1",
-        "name": "150g Holandský rezeň so syrom, zemiakovou kašou a coleslaw šalátom",
+        "name": "150g Bravčová krkovička s karamelizovanou bielou kapustou a parenou knedľou",
         "allergens": "1,3,7",
         "price": "9,80 €"
       },
       {
         "menu": "2",
-        "name": "350g Špagety Bolognese s parmezánom a bazalkovým olejom",
-        "allergens": "1,3,7",
+        "name": "350g Gyros wrap s kuracím mäsom, rímskym šalátom, fialovou kapustou, uhorkou, cibuľou s hranolkami a slaninovou majonézou",
+        "allergens": "1,7",
         "price": "9,80 €"
       },
       {
@@ -210,37 +205,37 @@
     "restaurant": "Moretti",
     "type": "classic_menu",
     "soup": {
-      "name": "Hovädzí vývar s rezancami",
-      "allergens": "1,3"
+      "name": "Toskánska minestrone",
+      "allergens": ""
     },
     "meals": [
       {
         "menu": "1",
-        "name": "Hovädzí hamburger so slaninkou, cheddarom a bbq omáčkou, hranolky",
-        "allergens": "1,7",
-        "price": "11,90 €"
-      },
-      {
-        "menu": "2",
-        "name": "Kuracie soté na čínsky spôsob, ryža",
-        "allergens": "",
-        "price": "9,90 €"
-      },
-      {
-        "menu": "3",
-        "name": "Bolognské lasagne",
-        "allergens": "1,3,7",
+        "name": "Hovädzie plátky na rozmaríne so sušenými rajčinami,zemiaková kaša",
+        "allergens": "7",
         "price": "10,90 €"
       },
       {
+        "menu": "2",
+        "name": "Pikantné rezančeky z bravčovej panenky v zemiakovej placke so syrom",
+        "allergens": "1,3,7",
+        "price": "11,90 €"
+      },
+      {
+        "menu": "3",
+        "name": "Spaghetti aglio e olio pepperoncino",
+        "allergens": "1,3",
+        "price": "9,90 €"
+      },
+      {
         "menu": "4",
-        "name": "Teľací viedenský rezeň, zemiaky s maslom a petržlenovou vňaťou ;",
+        "name": "Teľací viedenský rezeň, zemiaky s maslom a petržlenovou vňaťou",
         "allergens": "1,3,7",
         "price": "12,90 €"
       },
       {
         "menu": "5",
-        "name": "Losos na grile, kôprová/holanská omáčka, baby zemiaky",
+        "name": "Losos na grile, kôprová/holánska omáčka, baby zemiaky",
         "allergens": "1,7",
         "price": "12,90 €"
       },
@@ -315,33 +310,33 @@
     "week": "07.12.2026 - 11.12.2026",
     "days": [
       {
-        "day": "ŠTVRTOK",
-        "date": "10.12.2026",
+        "day": "PIATOK",
+        "date": "11.12.2026",
         "soup": {
-          "name": "Hubový guláš, chlieb",
+          "name": "Dolnozemská fazuľová polievka, chlieb",
           "weight": null,
           "description": null,
           "allergens": [
-            "1"
+            "1",
+            "7"
           ]
         },
         "menus": [
           {
             "number": 1,
             "price": "8,90 €",
-            "name": "Grilované kuracie prsia, tekvicové rizoto, rukolový šalát so cherry paradajkami",
-            "weight": "120g",
+            "name": "Pečené kuracie stehno v medovo čili marináde, dusená jazmínová ryža, šalát",
+            "weight": "240g",
             "description": null,
             "allergens": [
-              "1",
               "7"
             ]
           },
           {
             "number": 2,
             "price": "8,90 €",
-            "name": "Vyprážaný bravčový rezeň v trojobale, šťuchané zemiaky na cibuľke, šalát",
-            "weight": "120g",
+            "name": "Vyprážané rybie filé v trojobale, divadelný zemiakový šalát s majonézou",
+            "weight": "150g",
             "description": null,
             "allergens": [
               "1",
@@ -352,12 +347,14 @@
           {
             "number": 3,
             "price": "8,90 €",
-            "name": "Šalát s gril. hruškou, hroznom, granátovým jablkom, karamelizovanými orechami a Nivou, croissant",
+            "name": "Tvarohové guľkys čučoriedkami, orechová posýpka a maslo",
             "weight": "250g",
             "description": null,
             "allergens": [
               "1",
-              "7"
+              "3",
+              "7",
+              "8"
             ]
           }
         ]
