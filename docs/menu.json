@@ -1,7 +1,7 @@
 [
   {
     "restaurant": "Hoffer",
-    "soup": "Krémová tekvicová polievka s opraženými semiačkami",
+    "soup": "Silný hovädzí vývar zo špikovaných kostí s fritovanými rezancami a koreňovou zeleninou",
     "meals": [
       {
         "menu": 1,
@@ -213,79 +213,22 @@
   },
   {
     "restaurant": "Moretti",
-    "type": "classic_menu",
+    "type": "error",
+    "status": "error",
+    "message": "Menu sa nepodarilo načítať",
+    "image_url": "",
     "soup": {
-      "name": "Fazuľová kyslá, chlieb",
-      "allergens": "1,7"
+      "price": "",
+      "items": []
     },
-    "meals": [
-      {
-        "menu": "1",
-        "name": "150g Flank steak na šaláte s hranolkami, omáčka pepe verde",
-        "allergens": "7",
-        "price": "13,90 €"
-      },
-      {
-        "menu": "2",
-        "name": "150g Kuracie prsia plnené syrom v parmezánovej kruste, zemiakové pyré",
-        "allergens": "1,7",
-        "price": "10,90 €"
-      },
-      {
-        "menu": "3",
-        "name": "250g Bryndzové halušky so slaninkou",
-        "allergens": "1,3,7",
-        "price": "9,90 €"
-      },
-      {
-        "menu": "4",
-        "name": "Teľací viedenský rezeň, zemiaky s maslom a petržlenovou vňaťou",
-        "allergens": "1,3,7",
-        "price": "12,90 €"
-      },
-      {
-        "menu": "5",
-        "name": "Losos na grile, kôprová / holandská omáčka, baby zemiaky na masle 12.90€",
-        "allergens": "3,7",
-        "price": ""
-      },
-      {
-        "menu": "6",
-        "name": "Kuracie prsia so syrovou omáčkou so šunkou a pórom, ryža",
-        "allergens": "7",
-        "price": "9,90 €"
-      },
-      {
-        "menu": "7",
-        "name": "Insalata Roma (miešaný šalát s kuracími kúskami na grile, opečená bagetka)",
-        "allergens": "1,3",
-        "price": "9,90 €"
-      },
-      {
-        "menu": "8",
-        "name": "Insalata Gyros (miešaný šalát, kuracie prsia s gyros korením, feta)",
-        "allergens": "7",
-        "price": "10,50 €"
-      },
-      {
-        "menu": "9",
-        "name": "Vyprážaný bravčový rezeň z panenky, majonézový šalát/ryža,broskyňový kompót",
-        "allergens": "",
-        "price": "10,90 €"
-      },
-      {
-        "menu": "10",
-        "name": "Vyprážaný kurací rezeň, majonézový šalát/ryža,broskyňový kompót",
-        "allergens": "",
-        "price": "10,50 €"
-      },
-      {
-        "menu": "11",
-        "name": "Penne pomodoro (pikantné, nepikantné)",
-        "allergens": "1,3",
-        "price": "9,90 €"
-      }
-    ]
+    "meals": {
+      "price": "",
+      "items": []
+    },
+    "dessert": {
+      "price": "",
+      "items": []
+    }
   },
   {
     "restaurant": "Media Cafe",
@@ -320,53 +263,48 @@
     "week": "14.12.2026 - 18.12.2026",
     "days": [
       {
-        "day": "STREDA",
-        "date": "16.12.2026",
+        "day": "ŠTVRTOK",
+        "date": "17.12.2026",
         "soup": {
-          "name": "Slepačí vývar s mäsom, rezancami a zeleninou",
+          "name": "Zeleninová polievka Minestrone",
           "weight": null,
           "description": null,
-          "allergens": [
-            "1",
-            "3",
-            "9"
-          ]
+          "allergens": []
         },
         "menus": [
           {
             "number": 1,
             "price": "8,90 €",
-            "name": "Kuracia rolka s mozzarellou, baby špenátom a sušenými paradajkami, dusená ryža, šalát",
+            "name": "Kurací paprikáš, halušky, sterilizovaná uhorka",
             "weight": "120g",
             "description": null,
             "allergens": [
               "1",
+              "3",
               "7"
             ]
           },
           {
             "number": 2,
             "price": "8,90 €",
-            "name": "Hovädzie varené mäso, kôprová omáčka, knedľa",
+            "name": "Teľacie líčka na víne s restovanou koreňou zeleninou, zemiaková kaša",
             "weight": "120g",
             "description": null,
             "allergens": [
-              "1",
-              "3",
-              "7"
+              "7",
+              "9"
             ]
           },
           {
             "number": 3,
             "price": "8,90 €",
-            "name": "Caesar šalát ( kuracie mäso, vajíčko, syr parmezán, krutóny )",
-            "weight": "250g",
+            "name": "Vyprážaná ryba Tilapia v panko strúhanke, pečené zemiaky, uhorkový šalát so smotanou a kôprom",
+            "weight": "150g",
             "description": null,
             "allergens": [
               "1",
               "3",
-              "7",
-              "10"
+              "7"
             ]
           }
         ]
