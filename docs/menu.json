@@ -34,19 +34,19 @@
   {
     "restaurant": "Quo Vadis",
     "type": "ocr_menu",
-    "image_url": "https://www.quovadisnitra.sk/wp-content/uploads/2026/12/pondelok-6-1-724x1024.jpg",
-    "starter": "100gCviklové carpaccio s grilovaným kozím syrom a glazovanými vlašskými orechmi. /7,8/ 8,90 €",
-    "soup": "0,25 | Hubový krém s krutónmi. /1,7/",
+    "image_url": "https://www.quovadisnitra.sk/wp-content/uploads/2026/12/pondelok-7-1-724x1024.jpg",
+    "starter": "100gCviklové carpaccio sgrilovaným kozím syrom a glazovanými vlašskými orechmi. /7,8/ 8,90 €",
+    "soup": "0,25 l Slepačí vývar s mäsom, zeleninou a rezancami. /1,3,9/",
     "meals": [
       {
-        "name": "CLASSIC MENU - BURGER",
-        "description": "350g /150g Hovädzí burger s modrým syrom, cibuľovo-slaninovým džemom, podávaný s hranolkami a tatárskou omáčkou. /1,3,7/",
-        "price": "10,90 €"
+        "name": "CLASSIC MENU - HOVÄDZIE LÍČKO",
+        "description": "400g / 200g Hovädzie líčko podávané na syrových makarónoch, chrumkavá cibuľka. /1,3,7,/",
+        "price": "12,90 €"
       },
       {
-        "name": "DAILY CHOICE MENU - BURRATA",
-        "description": "350g/120g Burrata na listovom šaláte s glazovanou slivkou, chlebovými krutónmi a bylinkovým maslom. /1,3,7,/",
-        "price": "14,90 €"
+        "name": "DAILY CHOICE MENU - RIZOTO",
+        "description": "400g Špenátové rizoto s fritovaným vajíčkom na 63 “C. /[1,3,71/",
+        "price": "10,90 €"
       },
       {
         "name": "FIT MENU - CHOBOTNICA",
@@ -65,26 +65,31 @@
     "type": "ocr_menu",
     "image_url": "https://bellissimonitra.com/wp-content/uploads/2026/12/menu-bellissimo-9-722x1024.jpg",
     "starter": "",
-    "soup": "2. 350g/150g Hráškové risotto s krémovou burratou, slaninovým chipsom a chrumkavou cibulkou(1,7) 9,90€",
+    "soup": "60g Kuracie kung-pao s čerstvou zeleninou, bambusovými klíčkami, praženými arašidmi a jazminovou ryžou (6,8,9,1) 9,",
     "meals": [
       {
-        "name": "MENU 1",
-        "description": "4504/200g Hovädzie na kôpravej omáčke s domácou parenou knedľou (1,7) 1020€",
-        "price": null
-      },
-      {
-        "name": "MENU 3",
-        "description": "350g/160g Bravčový rezeň s majonézovým šalátom (1,0)",
+        "name": "MENU 2",
+        "description": "380g Špenátové halušky s gorgonzolovým krémom, pečenou slaninkou, chrumkavá cibuľka [1,3,7]",
         "price": "9,90 €"
       },
       {
+        "name": "MENU 3",
+        "description": "3504/160g Bravčový rezeň s majonézovým šalátom [1,0) 9390€",
+        "price": "3,71 €"
+      },
+      {
         "name": "MENU 4",
-        "description": "550g Pizza podľa týždennej ponuky (1,7)",
-        "price": "8,30 €"
+        "description": "550g Pizza podľa týždennej ponuky (1/7) 820€",
+        "price": null
       },
       {
         "name": "MENU 5",
-        "description": "350g/120g Čierne sépiové risotto s grilovanou chobotnicou na cesnaku a bylinkách (714)",
+        "description": "350g/120g Čierne sépiové risotto s grilovanou chobotnicou na cesnaku a bylinkách (714) AA Piatok XX | oročnán n M ŇNŇÁÄ Krém z pečených zemiakov s hribrní, | | | Ň 1 »pOB6O9 Hovädzí Burger so slaninkou, cheddarom, karamelizovanou cibuľkou, cherry paradajkami, ) Ä polníčkom, údenou majonézou, BBQ omáčkou a steakové hranolky (1,10) U! , 0g Domáce jahodovo-tvarohové gulky s opraženou strúhankou a práškovým cukrom () 320€ ANNE | 3. 350g/60g Bravčový rezeň s majonézovým šalátom (10) MN) 4. 550g Pizza podľa týždennej ponuky [1,7] “) | 5. 350g/120g Čierne sépiové risotto s grilovanou chobotnicou na cesnaku a bylinkách (714) A A A | Slepačia polievka s domácimi rezancami, zeleninou a mäsom (1,3,9) +2€ | A Zmena prílohy + 1€ N AT",
+        "price": "16,90 €"
+      },
+      {
+        "name": "MENU 5",
+        "description": "350g/120g Čierne sépiové risotto s grilovanou chobotnicou na cesnaku a bylinkách (714) — \"I RNAŇ",
         "price": "16,90 €"
       }
     ]
@@ -98,16 +103,16 @@
   },
   {
     "restaurant": "Hospúdka u Slováka",
-    "soup": "Mrkvový krém s údenou šunkou 0,3 l",
+    "soup": "Vianočná kapustnica, chlieb 0,3 l (1,7)",
     "meals": [
       {
         "menu": 1,
-        "name": "Grilovaná bravčová panenka, omáčka zo syru gorgonzola so šampiňónmi a opraženou slaninkou, fritovaný zemiak, grilované cherry paradajky 150 g (7)",
+        "name": "Kuracie „supreme“, kuriatková omáčka, gratinované zemiaky 200 g (3,7)",
         "price": "11,90 €"
       },
       {
         "menu": 2,
-        "name": "Vyprážané kuracie pečienky, pučené zemiaky s cibuľkou, hospodská tatárska omáčka 150 g (1,3,7)",
+        "name": "Vyprážaný mletý rezeň so syrom, zemiakový prívarok, chlieb 200 g (1,3,7)",
         "price": "9,90 €"
       },
       {
@@ -187,20 +192,20 @@
     "restaurant": "U Krba",
     "type": "classic_menu",
     "soup": {
-      "name": "Zeleninová s cícerom",
-      "allergens": "9"
+      "name": "Hovädzí vývar so špenátovými haluškami a zeleninou",
+      "allergens": "1,3,7,9"
     },
     "meals": [
       {
         "menu": "1",
-        "name": "150g Hovädzie chilli con carne s ryžou a kyslou smotanou",
-        "allergens": "1,7,9",
+        "name": "150g Sviečková na smotane s knedľou a brusnicami",
+        "allergens": "1,3,7,9",
         "price": "9,80 €"
       },
       {
         "menu": "2",
-        "name": "350g Hovädzie líčka na koreňovej zelenine so zemiakovou kašou a cviklou",
-        "allergens": "7,9",
+        "name": "350g Risotto Carbonara",
+        "allergens": "3,7",
         "price": "9,80 €"
       },
       {
@@ -213,22 +218,79 @@
   },
   {
     "restaurant": "Moretti",
-    "type": "error",
-    "status": "error",
-    "message": "Menu sa nepodarilo načítať",
-    "image_url": "",
+    "type": "classic_menu",
     "soup": {
-      "price": "",
-      "items": []
+      "name": "Slepačia s rezancami",
+      "allergens": "1,3"
     },
-    "meals": {
-      "price": "",
-      "items": []
-    },
-    "dessert": {
-      "price": "",
-      "items": []
-    }
+    "meals": [
+      {
+        "menu": "1",
+        "name": "Sviečková na smotane, knedľa",
+        "allergens": "1,7",
+        "price": "10,90 €"
+      },
+      {
+        "menu": "2",
+        "name": "Indická tikka marsala, ryža",
+        "allergens": "7",
+        "price": "9,90 €"
+      },
+      {
+        "menu": "3",
+        "name": "Ceasar šalát s grilovanými kur.prsiami, slaninkou, vajíčkom a dresingom",
+        "allergens": "3,7",
+        "price": "10,90 €"
+      },
+      {
+        "menu": "4",
+        "name": "Teľací viedenský rezeň, zemiaky s maslom a petržlenovou vňaťou",
+        "allergens": "1,3,7",
+        "price": "12,90 €"
+      },
+      {
+        "menu": "5",
+        "name": "Losos na grile, kôprová / holandská omáčka, baby zemiaky na masle 12.90€",
+        "allergens": "3,7",
+        "price": ""
+      },
+      {
+        "menu": "6",
+        "name": "Kuracie prsia so syrovou omáčkou so šunkou a pórom, ryža",
+        "allergens": "7",
+        "price": "9,90 €"
+      },
+      {
+        "menu": "7",
+        "name": "Insalata Roma (miešaný šalát s kuracími kúskami na grile, opečená bagetka)",
+        "allergens": "1,3",
+        "price": "9,90 €"
+      },
+      {
+        "menu": "8",
+        "name": "Insalata Gyros (miešaný šalát, kuracie prsia s gyros korením, feta)",
+        "allergens": "7",
+        "price": "10,50 €"
+      },
+      {
+        "menu": "9",
+        "name": "Vyprážaný bravčový rezeň z panenky, majonézový šalát/ryža,broskyňový kompót",
+        "allergens": "",
+        "price": "10,90 €"
+      },
+      {
+        "menu": "10",
+        "name": "Vyprážaný kurací rezeň, majonézový šalát/ryža,broskyňový kompót",
+        "allergens": "",
+        "price": "10,50 €"
+      },
+      {
+        "menu": "11",
+        "name": "Penne pomodoro (pikantné, nepikantné)",
+        "allergens": "1,3",
+        "price": "9,90 €"
+      }
+    ]
   },
   {
     "restaurant": "Media Cafe",
