@@ -1,9 +1,9 @@
 [
   {
     "restaurant": "Hoffer",
-    "status": "Web je momentálne nedostupný",
     "soup": "",
-    "meals": []
+    "meals": [],
+    "dessert": null
   },
   {
     "restaurant": "Quo Vadis",
@@ -41,17 +41,17 @@
   },
   {
     "restaurant": "Hospúdka u Slováka",
-    "soup": "Vianočná kapustnica, chlieb 0,3 l (1,7)",
+    "soup": "Hovädzí vývar s rezancami 0,3 l (1,3,9)",
     "meals": [
       {
         "menu": 1,
-        "name": "Kuracie „supreme“, kuriatková omáčka, gratinované zemiaky 200 g (3,7)",
-        "price": "11,90 €"
+        "name": "Vyprážaný viedenský teľací rezeň, viedenský zemiakový šalát s cibuľou 200 g (1,3,7)",
+        "price": "12,90 €"
       },
       {
         "menu": 2,
-        "name": "Vyprážaný mletý rezeň so syrom, zemiakový prívarok, chlieb 200 g (1,3,7)",
-        "price": "9,90 €"
+        "name": "Na panvičke pečený losos, paradajkový tatarák, zemiakové rösti, rukolový šalát 150 g (1,3,4)",
+        "price": "12,90 €"
       },
       {
         "menu": 4,
@@ -82,8 +82,22 @@
   },
   {
     "restaurant": "Kotolňa",
-    "soup": null,
-    "meals": []
+    "type": "error",
+    "status": "error",
+    "message": "Menu sa nepodarilo načítať",
+    "image_url": "",
+    "soup": {
+      "price": "",
+      "items": []
+    },
+    "meals": {
+      "price": "",
+      "items": []
+    },
+    "dessert": {
+      "price": "",
+      "items": []
+    }
   },
   {
     "restaurant": "Sakura",
