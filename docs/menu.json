@@ -1,39 +1,9 @@
 [
   {
     "restaurant": "Hoffer",
-    "soup": "0,33 l Rajčinová polievka so syrom",
-    "meals": [
-      {
-        "menu": 1,
-        "name": "2.)",
-        "price": "10,90 €"
-      },
-      {
-        "menu": 2,
-        "name": "3.)",
-        "price": "10,90 €"
-      },
-      {
-        "menu": 3,
-        "name": "4.)",
-        "price": "10,90 €"
-      },
-      {
-        "menu": 4,
-        "name": "DEZERT",
-        "price": "10,90 €"
-      },
-      {
-        "menu": 1,
-        "name": "2.)",
-        "price": "10,90 €"
-      }
-    ],
-    "dessert": {
-      "name": "Zapekané tvarohové palacinky preliate prelivom z lesného ovocia",
-      "weight": "50g",
-      "delivery": true
-    }
+    "status": "Web je momentálne nedostupný",
+    "soup": "",
+    "meals": []
   },
   {
     "restaurant": "Quo Vadis",
@@ -223,79 +193,22 @@
   },
   {
     "restaurant": "Moretti",
-    "type": "classic_menu",
+    "type": "error",
+    "status": "error",
+    "message": "Menu sa nepodarilo načítať",
+    "image_url": "",
     "soup": {
-      "name": "Francúzska cibuľačka s opečenou syrovou bagetkou",
-      "allergens": "1,7"
+      "price": "",
+      "items": []
     },
-    "meals": [
-      {
-        "menu": "1",
-        "name": "Pečené morčacie prsia,fazuľové lúsky, horčicová omáčka, zemiakový gratin",
-        "allergens": "1,3,7",
-        "price": "10,90 €"
-      },
-      {
-        "menu": "2",
-        "name": "Bravčová panenka plnená údeným syrom, špenátové gnochi",
-        "allergens": "1,7",
-        "price": "10,90 €"
-      },
-      {
-        "menu": "3",
-        "name": "Rigatoni s bravčovou panenkou a pórom",
-        "allergens": "1,3",
-        "price": "10,90 €"
-      },
-      {
-        "menu": "4",
-        "name": "Teľací viedenský rezeň, zemiaky s maslom a petržlenovou vňaťou",
-        "allergens": "1,3,7",
-        "price": "12,90 €"
-      },
-      {
-        "menu": "5",
-        "name": "Losos na grile, kôprová / holandská omáčka, baby zemiaky na masle",
-        "allergens": "3,7",
-        "price": "12,90 €"
-      },
-      {
-        "menu": "6",
-        "name": "Vykostené kuracie stehno na grile, ryža, broskyňový kompót",
-        "allergens": "",
-        "price": "10,90 €"
-      },
-      {
-        "menu": "7",
-        "name": "Insalata Roma (miešaný šalát s kuracími kúskami na grile, opečená bagetka)",
-        "allergens": "1,3",
-        "price": "9,90 €"
-      },
-      {
-        "menu": "8",
-        "name": "Insalata Gyros (miešaný šalát, kuracie prsia s gyros korením, feta)",
-        "allergens": "7",
-        "price": "10,50 €"
-      },
-      {
-        "menu": "9",
-        "name": "Vyprážaný bravčový rezeň z panenky, majonézový šalát/ryža,broskyňový kompót",
-        "allergens": "",
-        "price": "10,90 €"
-      },
-      {
-        "menu": "10",
-        "name": "Vyprážaný kurací rezeň, majonézový šalát/ryža,broskyňový kompót",
-        "allergens": "",
-        "price": "10,50 €"
-      },
-      {
-        "menu": "11",
-        "name": "Penne pomodoro (pikantné, nepikantné)",
-        "allergens": "1,3",
-        "price": "9,90 €"
-      }
-    ]
+    "meals": {
+      "price": "",
+      "items": []
+    },
+    "dessert": {
+      "price": "",
+      "items": []
+    }
   },
   {
     "restaurant": "Media Cafe",
